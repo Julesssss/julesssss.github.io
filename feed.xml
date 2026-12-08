@@ -5,8 +5,8 @@
     <description></description>
     <link>https://julesrosser.com/</link>
     <atom:link href="https://julesrosser.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Fri, 15 Aug 2025 09:07:58 -0700</pubDate>
-    <lastBuildDate>Fri, 15 Aug 2025 09:07:58 -0700</lastBuildDate>
+    <pubDate>Tue, 08 Dec 2026 15:12:34 -0800</pubDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:12:34 -0800</lastBuildDate>
     <generator>Jekyll v4.4.1</generator>
     
       <item>
@@ -154,32 +154,6 @@
         
         
         <category>blog</category>
-        
-      </item>
-    
-      <item>
-        <title>Twinkle</title>
-        <description>&lt;p&gt;&lt;em&gt;8th August, 2025&lt;/em&gt;&lt;/p&gt;
-
-&lt;h3 id=&quot;twinkle&quot;&gt;Twinkle&lt;/h3&gt;
-
-&lt;p&gt;Meet Twinkle, a British tabby adopted as a rescue in 2022. It didn’t take long to abandon the idea of renaming her.&lt;/p&gt;
-
-&lt;p&gt;&lt;img src=&quot;/assets/images/twinkle2.jpg&quot; alt=&quot;Twinkle sunbathing&quot; /&gt;&lt;/p&gt;
-
-&lt;p&gt;Twinkle loves the sun so was very happy to move to California.&lt;/p&gt;
-
-&lt;p&gt;&lt;img src=&quot;/assets/images/twinkle1.jpg&quot; alt=&quot;Twinkle with glasses&quot; /&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;img src=&quot;/assets/images/twinkle3.jpg&quot; alt=&quot;Twinkle on her throne&quot; /&gt;&lt;/p&gt;
-
-</description>
-        <pubDate>Fri, 08 Aug 2025 00:00:00 -0700</pubDate>
-        <link>https://julesrosser.com/cats/twinkle.html</link>
-        <guid isPermaLink="true">https://julesrosser.com/cats/twinkle.html</guid>
-        
-        
-        <category>cats</category>
         
       </item>
     
@@ -664,6 +638,24 @@ api &apos;example.dependency:1.0.0&apos;
         <pubDate>Sun, 01 Jul 2018 00:00:00 -0700</pubDate>
         <link>https://julesrosser.com/project/formula-1-tv.html</link>
         <guid isPermaLink="true">https://julesrosser.com/project/formula-1-tv.html</guid>
+        
+        
+        <category>project</category>
+        
+      </item>
+    
+      <item>
+        <title>Spotify Album Shuffle</title>
+        <description>&lt;p class=&quot;project-type&quot;&gt;Personal project&lt;/p&gt;
+
+&lt;p&gt;A music player, which uses the Spotify API to add functionality for playing a random album from your library. Background gradient is generated from the album artwork.&lt;/p&gt;
+
+&lt;p&gt;&lt;img src=&quot;../../assets/images/album-shuffle.png#appscreen&quot; alt=&quot;&quot; /&gt;
+&lt;img src=&quot;../../assets/images/album-shuffle-2.png#appscreen&quot; alt=&quot;&quot; /&gt;&lt;/p&gt;
+</description>
+        <pubDate>Sun, 01 Jul 2018 00:00:00 -0700</pubDate>
+        <link>https://julesrosser.com/project/spotify-album-shuffle.html</link>
+        <guid isPermaLink="true">https://julesrosser.com/project/spotify-album-shuffle.html</guid>
         
         
         <category>project</category>
