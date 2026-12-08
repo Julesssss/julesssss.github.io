@@ -214,7 +214,7 @@ var store = [{
 },{
     "title": "Birthday Reminder",
     "link": "/project/birthday-reminder.html",
-    "image": "https://camo.githubusercontent.com/857b6f916e18665e46896d8013ac0259574efd79/687474703a2f2f692e696d6775722e636f6d2f7a63463258345a2e706e67",
+    "image": "../../assets/images/birthday-reminder-1.png",
     "date": "November 1, 2015",
     "category": "project",
     "excerpt": "Personal project Birthday reminder is a simple Material Design Android app which notifies users of upcoming birthdays. Released in 2015,..."
